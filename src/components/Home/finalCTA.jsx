@@ -9,13 +9,13 @@ export default function FinalCTA() {
   const inView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section className="py-12 md:py-20 px-5 md:px-10 lg:px-16" ref={ref}>
+    <section className="pt-2 md:pt-6 pb-12 md:pb-20 px-5 md:px-10 lg:px-16" ref={ref}>
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="relative rounded-4xl overflow-hidden bg-cream-dark border border-gold/20 text-center py-16 md:py-24 px-6"
+          className="relative rounded-4xl overflow-hidden bg-cream-dark  text-center py-16 md:py-24 px-6"
         >
           {/* Decorative circles */}
           <div className="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/2 w-96 h-96 rounded-full border border-gold/10" />

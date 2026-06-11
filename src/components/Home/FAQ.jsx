@@ -68,7 +68,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState(0)
 
   return (
-    <section id="contact" className="py-20 md:py-28 px-5 md:px-10 lg:px-16" ref={ref}>
+    <section id="contact" className="py-4 md:py-28 px-5 md:px-10 lg:px-16" ref={ref}>
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-14">
