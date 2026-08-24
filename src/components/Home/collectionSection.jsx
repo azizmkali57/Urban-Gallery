@@ -1,70 +1,78 @@
 "use client";
 
+import { useId } from 'react';
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { BsArrowRight, BsChevronLeft, BsChevronRight } from "react-icons/bs";
 
 const collections = [
   {
+    id: "frames",
     title: "Frames",
     subtitle: "Fully Customisable",
     description:
       "Preserve your most cherished photographs in handcrafted resin frames with gold detailing.",
-    // gradient: "from-[#2a3a2a] to-[#1a2a1a]",
+    gradient: "from-[#2a3a2a] to-[#1a2a1a]",
     accent: "#8aab6a",
     image: "/images/collection/frames.png",
   },
   {
+    id: "nikkah-frames",
     title: "Nikkah Frames",
     subtitle: "Cherish your sacred beginning",
     description:
       "Celebrate the sacred bond of marriage with our exclusively crafted Nikkah keepsakes.",
-    // gradient: "from-[#3a2a1a] to-[#2a1a0a]",
+    gradient: "from-[#3a2a1a] to-[#2a1a0a]",
     accent: "#D4AC78",
     image: "/images/collection/nikkah-frames.png",
   },
   {
+    id: "wedding-cards",
     title: "Wedding Cards",
     subtitle: "Elegant designs, unforgettable impressions",
     description:
       "Luxurious wedding invitations and cards that set the tone for your perfect day.",
-    // gradient: "from-[#1a2a3a] to-[#0a1a2a]",
+    gradient: "from-[#1a2a3a] to-[#0a1a2a]",
     accent: "#78a8D4",
     image: "/images/collection/weddin-cards.png",
   },
   {
+    id: "clocks",
     title: "Clocks",
     subtitle: "Timeless beauty that keeps memories",
     description:
       "Functional art pieces that adorn your walls and mark every precious moment.",
-    // gradient: "from-[#2a2a3a] to-[#1a1a2a]",
+    gradient: "from-[#2a2a3a] to-[#1a1a2a]",
     accent: "#a078D4",
     image: "/images/collection/clocks.png",
   },
   {
+    id: "wall-art",
     title: "Wall Art",
     subtitle: "Make your walls speak elegance",
     description:
       "Statement pieces in large formats — Islamic calligraphy, abstract resin, and custom motifs.",
-    // gradient: "from-[#3a1a1a] to-[#2a0a0a]",
+    gradient: "from-[#3a1a1a] to-[#2a0a0a]",
     accent: "#D47878",
     image: "/images/collection/wall-art.png",
   },
   {
+    id: "bulk-orders",
     title: "Bulk Orders",
     subtitle: "Perfect for weddings, events & corporate gifts",
     description:
       "Custom wholesale orders crafted with the same care and quality as individual pieces.",
-    // gradient: "from-[#1a3a2a] to-[#0a2a1a]",
+    gradient: "from-[#1a3a2a] to-[#0a2a1a]",
     accent: "#78D4a0",
     image: "/images/collection/bulk-order.png",
   },
   {
+    id: "car-frames",
     title: "Car Frames",
     subtitle: "Carry your memories, everywhere",
     description:
       "Miniature resin art designed for your dashboard — elegance on every journey.",
-    // gradient: "from-[#2a1a3a] to-[#1a0a2a]",
+    gradient: "from-[#2a1a3a] to-[#1a0a2a]",
     accent: "#D4a078",
     image: "/images/collection/car-frames.png",
   },
@@ -85,7 +93,6 @@ const CollectionCard = ({ item, index }) => {
         ease: [0.22, 1, 0.36, 1],
       }}
       className="group relative flex-shrink-0 w-[260px] md:w-auto rounded-3xl overflow-hidden cursor-pointer h-[240px]"
-
     >
       {/* Background */}
       <div
@@ -115,10 +122,10 @@ const CollectionCard = ({ item, index }) => {
         <div className="relative z-10 h-full flex flex-col justify-between p-6">
           <div>
             <span
-              className="text-xs font-medium"
+              className="text-xs font-medium uppercase tracking-wider"
               style={{ color: item.accent }}
             >
-              {item.id}
+              {item.title}
             </span>
 
             <h3 className="mt-2 text-2xl font-light text-white">
@@ -130,7 +137,7 @@ const CollectionCard = ({ item, index }) => {
             </p>
           </div>
 
-          <button className="text-white text-sm flex items-center gap-2">
+          <button className="text-white text-sm flex items-center gap-2 hover:gap-3 transition-all duration-300">
             Explore
             <span>→</span>
           </button>
@@ -186,7 +193,8 @@ export default function Collections() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="font-poppins text-charcoal/60 text-sm md:text-base max-w-md mx-auto leading-relaxed"
         >
-          Each piece is more than décor — it's your story, <br/> preserved in resin.
+          Each piece is more than décor — it's your story, <br /> preserved in
+          resin.
         </motion.p>
       </div>
 
@@ -225,7 +233,9 @@ export default function Collections() {
                   behavior: "smooth",
                 })
               }
-              className={`rounded-full transition-all duration-300 ${i === 0 ? "w-6 h-2 bg-gold" : "w-2 h-2 bg-gold/30"}`}
+              className={`rounded-full transition-all duration-300 ${
+                i === 0 ? "w-6 h-2 bg-gold" : "w-2 h-2 bg-gold/30"
+              }`}
             />
           ))}
         </div>

@@ -8,6 +8,7 @@ import FAQ from "@/components/Home/FAQ";
 import FinalCTA from "@/components/Home/finalCTA";
 import Footer from "@/components/layout/Footer/footer";
 
+
 export default function Home() {
   return (
     <main>
@@ -23,24 +24,20 @@ export default function Home() {
           backgroundAttachment: "scroll",
         }}
       >
-        {/* Optional overlay */}
+        
         <div className="absolute" />
 
         <div className="relative z-10">
           <Hero />
-          <Collections />
-          {/* <FeaturedBanner /> */}
+          <Collections />       
           <WhyUs />
           <Customisation />
-          {/* <Gallery /> */}
           <Testimonials />
-          {/* <InstagramFeed /> */}
           <FAQ />
           <FinalCTA />
+         
         </div>
       </div>
-
-      {/* Footer */}
       <Footer />
     </main>
   );
